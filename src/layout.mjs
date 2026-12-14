@@ -158,8 +158,8 @@ export function articleLd(g, path) {
     '@type': 'Article', headline: g.h1, description: g.description, inLanguage: 'en-US',
     datePublished: publishedIso(g), dateModified: modifiedIso(g),
     mainEntityOfPage: SITE.origin + path,
-    author: { '@type': 'Organization', name: 'AdStern – Agentur für digitales Marketing', url: SITE.origin + '/about/' },
-    publisher: { '@type': 'Organization', name: 'AdStern – Agentur für digitales Marketing', url: SITE.origin + '/imprint/' }
+    author: { '@type': 'Organization', name: 'AdStern', slogan: 'Strategie. Kreation. Digitale Ideen.', url: SITE.origin + '/about/' },
+    publisher: { '@type': 'Organization', name: 'AdStern', slogan: 'Strategie. Kreation. Digitale Ideen.', url: SITE.origin + '/imprint/' }
   };
 }
 
@@ -223,7 +223,7 @@ ${relatedHtml(t.related, lookup)}
       applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any (runs in the web browser)', isAccessibleForFree: true,
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, inLanguage: 'en-US',
       datePublished: publishedIso(t), dateModified: modifiedIso(t),
-      publisher: { '@type': 'Organization', name: 'AdStern – Agentur für digitales Marketing', url: SITE.origin + '/imprint/' }
+      publisher: { '@type': 'Organization', name: 'AdStern', slogan: 'Strategie. Kreation. Digitale Ideen.', url: SITE.origin + '/imprint/' }
     }, faqLd(t.faq)]
   });
 }
